@@ -1,11 +1,11 @@
 # Kalman Filtering for Structural Dynamics
 
-MATLAB tutorial examples for estimating structural responses, unknown forces, and mechanical parameters from noisy acceleration measurements.
+MATLAB tutorial examples for estimating structural responses, unknown forces, and mechanical parameters from noisy acceleration measurements. The tutorials are also presented and adapted from material by Prof. Eleni Chatzi and Dr. Vasilis Dertimanis.
 
 The tutorial covers six filtering approaches through three structural configurations: a linear three-degree-of-freedom (3DOF) chain, a nonlinear single-degree-of-freedom (SDOF) Duffing oscillator, and a linear SDOF oscillator with unknown force, stiffness, and damping. It combines executable examples with explanations, equations, configuration figures, and comparisons against simulated truth.
 
 **Teaching adaptation:** Charikleia Stoura  
-**Original implementation authors:** [add verified source credits]  
+**Original implementation authors:** Vasilis Dertimanis 
 **Last updated:** 3 December 2026
 
 ## Algorithms and estimation tasks
