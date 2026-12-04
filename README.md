@@ -29,7 +29,7 @@ The governing equation is
 
 $$
 \mathbf{M}\ddot{\mathbf{q}}+
-\mathbf{H}\dot{\mathbf{q}}+
+\mathbf{C}\dot{\mathbf{q}}+
 \mathbf{K}\mathbf{q}=\mathbf{P}\mathbf{f},
 \qquad
 \mathbf{C}=0.02\mathbf{M}+0.0003\mathbf{K}.
@@ -38,7 +38,7 @@ $$
 - Masses: $m_1=100 \mathrm{kg}, m_2=m_3=80 \mathrm{kg}$.
 - Spring stiffnesses: $k_1=2\times10^5 \mathrm{N/m}, k_2=k_3=1.5\times10^5 \mathrm{N/m}$.
 - Random forces act at DOFs 1 and 3; acceleration is measured at those DOFs.
-- Sampling period: `0.005` s.
+- Sampling period: $T_\mathrm{s} = 0.005$ s.
 - Structural parameters are known in all three filters.
 
 The KF receives the force histories and estimates the six mechanical states. The AKF and DKF estimate the same states together with the two unknown force components. These cases share the same simulated dataset.
@@ -51,9 +51,9 @@ $$
 m\ddot q+c\dot q+kq+k_{\mathrm{nl}}q^3=u(t).
 $$
 
-- Known parameters: `m = 100` kg, `c = 20` Ns/m, `k = 2000` N/m, and `knl = 300` N/m³.
+- Known parameters: $m = 100$ kg, $c = 20$ Ns/m, $k = 2000$ N/m, and $knl = 300$ N/m³.
 - Known harmonic force: amplitude `1` N and frequency `2` Hz.
-- Sampling period: `0.01` s.
+- Sampling period: $T_\mathrm{s} = 0.01$ s.
 - Estimated states: displacement and velocity.
 
 The cubic spring makes the physical model nonlinear. The EKF and UKF use the same model and measurements; their uncertainty propagation uses Jacobians and sigma points, respectively.
