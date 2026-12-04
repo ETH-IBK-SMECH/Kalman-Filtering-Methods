@@ -51,9 +51,9 @@ $$
 m\ddot q+c\dot q+kq+k_{\mathrm{nl}}q^3=u(t).
 $$
 
-- Known parameters: $m = 100$ kg, $c = 20$ Ns/m, $k = 2000$ N/m, and $knl = 300$ N/m³.
+- Known parameters: $m = 100 \mathrm{kg}$, $c = 20 \mathrm{Ns/m}$, $k = 2000 \mathrm{N/m}$, and $knl = 300 \mathrm{N/m³}$.
 - Known harmonic force: amplitude `1` N and frequency `2` Hz.
-- Sampling period: $T_\mathrm{s} = 0.01$ s.
+- Sampling period: $T_\mathrm{s} = 0.01 \mathrm{s}$.
 - Estimated states: displacement and velocity.
 
 The cubic spring makes the physical model nonlinear. The EKF and UKF use the same model and measurements; their uncertainty propagation uses Jacobians and sigma points, respectively.
@@ -63,14 +63,14 @@ The cubic spring makes the physical model nonlinear. The EKF and UKF use the sam
 The physical oscillator satisfies
 
 $$
-M\ddot q+C\dot q+Kq=f(t).
+M\ddot q+C\dot q+Kq=u(t).
 $$
 
-- Known mass: `M = 30` kg.
-- Simulated true stiffness: `K = 4e7` N/m.
-- Simulated true damping: `C = 50000` Ns/m.
+- Known mass: $M = 30 \mathrm{kg}$.
+- Simulated true stiffness: $K = 4e7 \mathrm{N/m}$.
+- Simulated true damping: $C = 50000 \mathrm{Ns/m}.
 - Unknown random force and one acceleration measurement channel.
-- Sampling period: `0.0005` s.
+- Sampling period: $T_\mathrm{s} = 0.0005 \mathrm{s}$.
 - Initial stiffness and damping estimates: `80%` of their true values.
 
 One filter estimates the force, while the other estimates displacement, velocity, stiffness, and damping. In physical units, its augmented vector is
@@ -89,17 +89,10 @@ Although the physical oscillator is linear, the products of unknown quantities, 
 | `src/filters/` | Reusable filtering functions |
 | `src/models/` | Structural models, observation functions, and Jacobians |
 | `src/utils/` | Simulation and supporting functions |
-| `examples/` | Three executable examples, one per configuration |
-| `tutorials/` | Illustrated MATLAB Live Script |
-| `docs/` | Presentation material, configuration figures, and PDF documentation |
-| `results/` | Generated outputs, excluded from version control |
+| `Kalman_Filter_Examples` | Illustrated MATLAB Live Script |
+| `Kalman_Filterig_Tutorial` | Presentation material |
 | `REFERENCES.md` | Background literature and implementation credits |
 
-The example entry points are:
-
-- `examples/example_01_linear_3dof.m`
-- `examples/example_02_duffing_sdof.m`
-- `examples/example_03_sdof_identification.m`
 
 Keep reusable implementations in `src/` and call them from the examples and tutorial.
 
@@ -109,7 +102,7 @@ Keep reusable implementations in `src/` and call them from the examples and tuto
 - The custom filter, model, and utility functions used by the examples.
 - Any additional toolboxes required by those implementations; consult their original documentation.
 
-**Tested MATLAB release and required toolboxes:** [add verified details]
+**Tested MATLAB release and required toolboxes:** MATLABR2024b
 
 Required helper functions include the six filter functions, the `cubicSpringHarmonic*` model and Jacobian functions, the `uncertainSDOF*` functions, `uncertainDOFForceStateMatrix`, `uncertainDOFFeedforwardMatrix`, `dlsimn`, and `rm`. Their definitions must be included or made available on the MATLAB path; the main demonstration script alone is insufficient.
 
@@ -142,7 +135,7 @@ Numerical settings, noise covariance choices, and initialization are specified i
 
 ## Credits and references
 
-The tutorial and teaching adaptation are prepared by Charikleia Stoura. Record verified original implementation credits in the source headers and `REFERENCES.md`, and retain any accompanying third-party notices. Algorithm references and implementation authorship should be documented separately.
+The tutorial and teaching adaptation are prepared by Charikleia Stoura based on Material from Eleni Chatzi and Vasilis Dertimanis. Record verified original implementation credits in the source headers and `REFERENCES.md`, and retain any accompanying third-party notices. Algorithm references and implementation authorship should be documented separately.
 
 ## License
 
