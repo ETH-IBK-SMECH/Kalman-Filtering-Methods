@@ -130,7 +130,3 @@ Numerical settings, noise covariance choices, and initialization are specified i
 ## Credits and references
 
 The tutorial and teaching adaptation are prepared by Charikleia Stoura based on Material from Eleni Chatzi and Vasilis Dertimanis. Record verified original implementation credits in the source headers and `REFERENCES.md`, and retain any accompanying third-party notices. Algorithm references and implementation authorship should be documented separately.
-
-## License
-
-[Add the selected license and the corresponding `LICENSE` file. Retain the licensing terms associated with any third-party implementations.]
