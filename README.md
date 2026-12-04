@@ -1,11 +1,11 @@
 # Kalman Filtering for Structural Dynamics
 
-MATLAB tutorial examples for estimating structural responses, unknown forces, and mechanical parameters from noisy acceleration measurements. The tutorials are also presented and adapted from material by Prof. Eleni Chatzi and Dr. Vasilis Dertimanis.
+MATLAB tutorial examples for estimating structural responses, unknown forces, and mechanical parameters from noisy acceleration measurements. The accompanying tutorial is adapted from material by Prof. Eleni Chatzi and Dr. Vasilis Dertimanis.
 
 The tutorial covers six filtering approaches through three structural configurations: a linear three-degree-of-freedom (3DOF) chain, a nonlinear single-degree-of-freedom (SDOF) Duffing oscillator, and a linear SDOF oscillator with unknown force, stiffness, and damping. It combines executable examples with explanations, equations, configuration figures, and comparisons against simulated truth.
 
-**Teaching adaptation:** Charikleia Stoura  
-**Original implementation authors:** Vasilis Dertimanis 
+**MATLAB scripts adaptation:** Charikleia Stoura  
+**Original implementation author:** Vasilis Dertimanis
 **Last updated:** 3 December 2026
 
 ## Algorithms and estimation tasks
@@ -35,8 +35,8 @@ $$
 \mathbf{H}=0.02\mathbf{M}+0.0003\mathbf{K}.
 $$
 
-- Masses: `[100, 80, 80]` kg.
-- Spring stiffnesses: `[200000, 150000, 150000]` N/m.
+- Masses: $$ m_1=100\,\mathrm{kg}, m_2=m_3=80\,\mathrm{kg}$$.
+- Spring stiffnesses: $$k_1=2\times10^5\,\mathrm{N/m}, k_2=k_3=1.5\times10^5\,\mathrm{N/m}$$.
 - Random forces act at DOFs 1 and 3; acceleration is measured at those DOFs.
 - Sampling period: `0.005` s.
 - Structural parameters are known in all three filters.
