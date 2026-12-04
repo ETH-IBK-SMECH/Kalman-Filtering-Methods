@@ -114,16 +114,10 @@ Required helper functions include the six filter functions, the `cubicSpringHarm
 
 ```matlab
 setup
-open(fullfile('tutorials','Kalman_Filter_Examples.mlx'))
+open(fullfile('Kalman_Filter_Examples.mlx'))
 ```
 
-Run the tutorial sections from top to bottom. When running an individual filter, first run the setup and data-generation section for its configuration. The example scripts in `examples/` provide the corresponding executable workflows.
-
-For repeatable random input histories, set a seed before generating the data, for example:
-
-```matlab
-rng(1,'twister')
-```
+Run the tutorial sections from top to bottom. When running an individual filter, first run the setup and data-generation section for its configuration. 
 
 Use the same generated record when comparing filters for a given configuration.
 
