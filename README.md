@@ -35,8 +35,8 @@ $$
 \mathbf{C}=0.02\mathbf{M}+0.0003\mathbf{K}.
 $$
 
-- Masses: $m_1=100\,\mathrm{kg}, m_2=m_3=80\,\mathrm{kg}$.
-- Spring stiffnesses: $k_1=2\times10^5\,\mathrm{N/m}, k_2=k_3=1.5\times10^5\,\mathrm{N/m}$.
+- Masses: $m_1=100 \mathrm{kg}, m_2=m_3=80 \mathrm{kg}$.
+- Spring stiffnesses: $k_1=2\times10^5 \mathrm{N/m}, k_2=k_3=1.5\times10^5 \mathrm{N/m}$.
 - Random forces act at DOFs 1 and 3; acceleration is measured at those DOFs.
 - Sampling period: `0.005` s.
 - Structural parameters are known in all three filters.
